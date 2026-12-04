@@ -1,0 +1,70 @@
+/* ===== الإعدادات العامة ===== */
+body {
+    background-color: #f4f6fb;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* ===== الهيدر ===== */
+.app-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+/* ===== الكروت ===== */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+/* ===== صندوق الأخطاء ===== */
+#errorBox:empty {
+    display: none; /* يختفي لما يكون فاضي */
+}
+
+#errorBox {
+    background-color: #fdecec;
+    border-right: 4px solid #dc3545;
+    padding: 10px 12px;
+    border-radius: 6px;
+}
+
+/* ===== عنصر الطالب في القائمة ===== */
+.student-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid #eef0f4;
+}
+
+.student-item:last-child {
+    border-bottom: none;
+}
+
+/* ===== التقرير ===== */
+.report-stat {
+    background-color: #f8fafc;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+}
+
+.report-stat .value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+/* ===== الموبايل ===== */
+@media (max-width: 576px) {
+    .student-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+}
